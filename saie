@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Arquitectura & Cursos — [Nombre de tu empresa]</title>
+<meta name="description" content="Empresa dedicada a arquitectura y cursos de diseño digital: AutoCAD, Revit, SketchUp, Photoshop, Illustrator y más." />
+<link rel="icon" href="data:;base64,iVBORw0KGgo=">
+
+<style>
+  :root{
+    --accent:#0f766e;
+    --muted:#6b7280;
+    --bg:#f8fafc;
+    --card:#ffffff;
+    --radius:14px;
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:#0f172a;line-height:1.45}
+  .container{max-width:1100px;margin:32px auto;padding:0 20px}
+  header{display:flex;align-items:center;justify-content:space-between;gap:20px}
+  .brand{display:flex;align-items:center;gap:12px}
+  .logo{
+    width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#065f46);
+    display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:20px;
+    box-shadow:0 6px 18px rgba(15,118,110,0.14);
+  }
+  nav a{margin-left:14px;color:var(--muted);text-decoration:none;font-weight:600}
+  .hero{display:grid;grid-template-columns:1fr;gap:22px;margin-top:24px;align-items:center}
+  .hero-card{background:var(--card);padding:26px;border-radius:var(--radius);box-shadow:0 10px 30px rgba(2,6,23,0.06)}
+  .hero h1{margin:0;font-size:28px}
+  .cta{display:inline-block;margin-top:12px;padding:10px 16px;border-radius:10px;background:var(--accent);color:#fff;text-decoration:none;font-weight:700}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:18px}
+  .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(2,6,23,0.04)}
+  .small{color:var(--muted);font-size:14px}
+  .courses ul{padding-left:18px;margin:8px 0}
+  .portfolio img{width:100%;height:160px;object-fit:cover;border-radius:8px}
+  footer{margin-top:30px;padding:18px;text-align:center;color:var(--muted)}
+  /* responsive tweaks */
+  @media(min-width:900px){
+    .hero{grid-template-columns:1fr 420px}
+    .hero h1{font-size:36px}
+  }
+  .tag{display:inline-block;background:#eefbf9;color:#054f45;padding:6px 10px;border-radius:999px;font-weight:700;font-size:13px}
+  .contact-form input,.contact-form textarea{width:100%;padding:10px;border-radius:10px;border:1px solid #e6eef0;margin-top:8px}
+  .contact-btn{display:inline-block;margin-top:8px;padding:10px 14px;border-radius:10px;background:#111827;color:#fff;text-decoration:none}
+</style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">AR</div>
+        <div>
+          <div style="font-weight:800">[Nombre de tu empresa]</div>
+          <div class="small">Arquitectura · Cursos · Diseño digital</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#servicios">Servicios</a>
+        <a href="#cursos">Cursos</a>
+        <a href="#portafolio">Portafolio</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </header>
+
+    <section class="hero" aria-label="Hero">
+      <div class="hero-card">
+        <span class="tag">Arquitectura + Formación</span>
+        <h1>Transformamos ideas en proyectos reales y enseñamos a diseñarlos digitalmente</h1>
+        <p class="small">Ofrecemos servicios de arquitectura integral y cursos prácticos en AutoCAD, Revit, SketchUp, Photoshop, Illustrator y más — presenciales y en línea.</p>
+        <a class="cta" href="#contacto">Contáctanos — Solicita asesoría</a>
+
+        <div class="grid" style="margin-top:18px">
+          <div class="card">
+            <strong>Proyectos arquitectónicos</strong>
+            <div class="small">Diseño conceptual, planos ejecutivos y acompañamiento.</div>
+          </div>
+          <div class="card">
+            <strong>Capacitación práctica</strong>
+            <div class="small">Cursos por niveles, certificados y con enfoque profesional.</div>
+          </div>
+        </div>
+      </div>
+
+      <aside style="padding-left:8px">
+        <div class="card" style="text-align:center">
+          <div style="font-weight:800;font-size:18px">Próximo curso</div>
+          <div class="small">AutoCAD intensivo — 40 horas</div>
+          <div style="margin-top:12px">
+            <a class="contact-btn" href="#contacto">Inscribirme</a>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:14px">
+          <strong>Horario flexible</strong>
+          <p class="small">Clases vespertinas y fines de semana. Material y proyectos reales incluidos.</p>
+        </div>
+      </aside>
+    </section>
+
+    <section id="servicios" style="margin-top:26px">
+      <h2>Servicios</h2>
+      <div class="grid" style="margin-top:12px">
+        <div class="card">
+          <strong>Arquitectura residencial y comercial</strong>
+          <p class="small">Concepto, planos, gestión y dirección de obra.</p>
+        </div>
+        <div class="card">
+          <strong>Modelado BIM y planos ejecutivos</strong>
+          <p class="small">Entregables en Revit y documentación técnica lista para obra.</p>
+        </div>
+        <div class="card">
+          <strong>Visualización 3D</strong>
+          <p class="small">Renderizados y recorridos en SketchUp y motores compatibles.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="cursos" class="courses" style="margin-top:22px">
+      <h2>Cursos destacados</h2>
+      <div class="grid">
+        <div class="card">
+          <strong>AutoCAD — Básico a Avanzado</strong>
+          <p class="small">Plan práctico, ejercicios y certificado.</p>
+          <ul>
+            <li>30 horas</li>
+            <li>Proyecto final: plano de vivienda</li>
+          </ul>
+        </div>
+        <div class="card">
+          <strong>Revit — Modelado arquitectónico</strong>
+          <p class="small">BIM, familias, documentación y coordinación.</p>
+          <ul>
+            <li>40 horas</li>
+            <li>Entrega: modelo y set de planos</li>
+          </ul>
+        </div>
+        <div class="card">
+          <strong>SketchUp + V-Ray (visualización)</strong>
+          <p class="small">Modelado rápido y renderizado.</p>
+        </div>
+        <div class="card">
+          <strong>Photoshop e Illustrator para arquitectos</strong>
+          <p class="small">Presentaciones, pósters y edición de renders.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="portafolio" class="portfolio" style="margin-top:22px">
+      <h2>Portafolio</h2>
+      <div class="grid" style="align-items:start">
+        <div class="card"><img src="https://via.placeholder.com/800x500?text=Proyecto+1" alt="Proyecto 1"><div class="small" style="margin-top:8px">Vivienda unifamiliar — diseño y planos</div></div>
+        <div class="card"><img src="https://via.placeholder.com/800x500?text=Proyecto+2" alt="Proyecto 2"><div class="small" style="margin-top:8px">Oficinas comerciales — remodelación</div></div>
+        <div class="card"><img src="https://via.placeholder.com/800x500?text=Curso+AutoCAD" alt="Curso AutoCAD"><div class="small" style="margin-top:8px">Clases prácticas con proyecto final</div></div>
+      </div>
+    </section>
+
+    <section id="testimonios" style="margin-top:22px">
+      <h2>Testimonios</h2>
+      <div class="grid">
+        <div class="card"><strong>María G.</strong><div class="small" style="margin-top:6px">"Excelente curso, aprendí a entregar planos listos para obra."</div></div>
+        <div class="card"><strong>Carlos R.</strong><div class="small" style="margin-top:6px">"Profesionales y apoyo en cada paso del proyecto."</div></div>
+      </div>
+    </section>
+
+    <section id="contacto" style="margin-top:22px">
+      <h2>Contacto</h2>
+      <div class="grid">
+        <div class="card contact-form">
+          <div style="font-weight:700">Escríbenos</div>
+          <p class="small">Tel / WhatsApp: +52 [tu número] · Email: contacto@tudominio.com</p>
+          <form action="mailto:contacto@tudominio.com" method="post" enctype="text/plain">
+            <label class="small">Nombre</label>
+            <input type="text" name="Nombre" placeholder="Tu nombre" required>
+            <label class="small">Email</label>
+            <input type="email" name="Email" placeholder="tu@correo.com" required>
+            <label class="small">Mensaje</label>
+            <textarea name="Mensaje" rows="4" placeholder="¿En qué podemos ayudarte?" required></textarea>
+            <button class="contact-btn" type="submit">Enviar por email</button>
+          </form>
+        </div>
+
+        <div class="card">
+          <strong>Datos</strong>
+          <p class="small" style="margin-top:8px">Dirección: [Tu dirección] · Horario: Lun-Vie 9:00–18:00</p>
+          <div style="margin-top:12px">
+            <a href="https://wa.me/52TU_NUMERO" class="contact-btn" style="background:var(--accent)">Chat por WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      © <span id="anio"></span> [Nombre de tu empresa] — Arquitectura y formación. Diseño y cursos profesionales.
+    </footer>
+  </div>
+
+<script>
+  document.getElementById('anio').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
